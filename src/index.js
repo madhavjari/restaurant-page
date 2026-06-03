@@ -3,19 +3,31 @@ import menu from "./menu.js";
 import contact from "./contact.js";
 const content = document.getElementById('content');
 
-document.getElementById('menu').addEventListener('click', () => {
+function openHome() {
+    content.innerHTML = '';
+    content.appendChild(home);
+}
+
+function openMenu() {
     content.innerHTML = '';
     content.appendChild(menu);
+}
+
+function openContact() {
+    content.innerHTML = '';
+    content.appendChild(contact);
+}
+
+document.getElementById('menu').addEventListener('click', () => {
+    openMenu();
 });
 
 document.getElementById('home').addEventListener('click', () => {
-    content.innerHTML = '';
-    content.appendChild(home);
+    openHome();
 });
 
 document.getElementById('contact').addEventListener('click', () => {
-    content.innerHTML = '';
-    content.appendChild(contact);
+    openContact();
 });
 
 content.appendChild(home);
