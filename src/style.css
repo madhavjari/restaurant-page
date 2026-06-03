@@ -25,9 +25,14 @@ body {
 body {
   font-family: "Trebuchet MS", "Segoe UI", sans-serif;
   color: var(--text);
-  background:
+  background-image:
     linear-gradient(180deg, rgba(22, 14, 10, 0.56), rgba(22, 14, 10, 0.78)),
-    url(../img/background.jpg) center / cover fixed no-repeat;
+    url(../img/background.webp);
+
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: scroll;
 }
 
 body::before {
@@ -276,6 +281,7 @@ button:active {
     border-radius: 1rem;
     gap: 0.4rem;
     flex-wrap: nowrap;
+    backdrop-filter: none;
   }
 
   .nav button {
