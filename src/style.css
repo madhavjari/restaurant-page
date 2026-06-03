@@ -29,7 +29,7 @@ body {
     linear-gradient(180deg, rgba(22, 14, 10, 0.56), rgba(22, 14, 10, 0.78)),
     url(../img/background.webp);
 
-  background-position: center;
+  background-position: 50% 25%;
   background-size: cover;
   background-repeat: no-repeat;
   background-attachment: scroll;
